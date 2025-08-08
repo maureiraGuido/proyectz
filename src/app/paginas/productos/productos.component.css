@@ -1,0 +1,61 @@
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card{
+    color: black;
+   border: none;
+   border-radius: 10px;
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+   transition: transform 0.3s, box-shadow 0.3s;
+   overflow: hidden;
+   width: 300px;
+   background-color: whitesmoke;
+   text-align: center;
+
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+   margin:2mm;
+
+}
+
+img{
+      height: 400px;
+
+}
+
+.card:hover{
+    transform:  translateY(-5px);
+    box-shadow: 0 129px 242px rgba(0, 0, 0, 0.15);
+}
+button{
+    color: green;
+}
+.card.title{
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;       /* Centra el texto */
+    font-size: 3.5rem;        /* Agranda el tamaño del texto */
+    margin-bottom: 30px;      /* Espacio debajo del título */
+    font-weight: bold;        /* (Opcional) Que se vea más fuerte */
+    color: #faf2f2;              /* (Opcional) Color del texto */
+  }
+
+  .no-resultados {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+  }
+  
+  .no-resultados img {
+    max-width: 1000px; /* opcional, ajustá según lo que necesites */
+    margin-top: 10px;
+  }
+  

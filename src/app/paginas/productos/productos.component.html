@@ -1,0 +1,53 @@
+<h1>Los Mejores Juegos de Pago de StarGame</h1>
+<!-- f-->
+ <!-- f-->
+  <form class="d-flex justify-content-center mb-4" (submit)="$event.preventDefault()">
+    <!-- f-->
+     <!-- f-->
+      <!-- f-->
+       <input
+       type="text"
+       class="form-control w-50"
+       placeholder="buscar Videojuego..."
+       [(ngModel)]="textoFiltroActual"
+       (ngModelChange)="buscar()" 
+       name="busqueda">
+
+       <button *ngIf="textoFiltroActual" type="button" class="btn btn-outline-secondary ms-2" (click)="limpiarFiltro()"
+       >
+    &times;
+</button>
+  </form>
+
+  <!-- f-->
+   <div class="card-container justify-content-center d-flex flex-wrap">
+
+    <!-- f-->
+     <!-- f-->
+   </div>
+<div class="card-container justify-content-center d-flex flex-wrap">
+    <ng-container  *ngIf="ProductoFiltrados.length > 0; else noResultados">
+    <ng-container *ngFor="let producto of ProductoFiltrados">
+        <div *ngIf="producto.disponibilidad" class="card">
+            <img [src]="producto.imagen" alt="{{producto.nombre}}" class="product-image">
+            <h2>{{producto.nombre}}</h2>
+            <p>{{producto.descripcion}}</p>
+            <p>Precio: {{producto.precio | currency}}</p>
+            <button type="button" class="btn btn-outline-primary" (click)="agregar(producto)"><i class=" bi bi-cart-plus"></i></button>
+
+            <button type="button" class="btn btn-outline-danger" (click)="agregarAFav(producto)">
+                <i class="bi bi-heart"></i>
+              </button>
+        </div>
+    </ng-container>
+    </ng-container>
+    <!---->
+    <ng-template #noResultados>
+        <div class="no-resultados">
+          <p>Lo siento, no se encontraron esos Videojuegos con esos criterios...</p>
+          <img src="/takopi.gif" alt="GIF Takopi">
+        </div>
+      </ng-template>
+      
+</div>
+

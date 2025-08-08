@@ -1,0 +1,82 @@
+<nav class="navbar navbar-expand-lg bg-dark text-white py-3">
+  <div class="container-fluid d-flex align-items-center justify-content-between">
+    
+    <!-- Logo -->
+     <img src="/pi3.png" alt="takopi" class="pi">
+    <a class="navbar-brand d-flex align-items-center" [routerLink]="['/inicio']">
+      <span class="text-white fw-bold">STAR<span class="text-primary">GAME</span></span>
+    </a>
+
+    <!-- Search bar centrado -->
+    <form class="d-flex flex-grow-1 mx-4" role="search">
+      <input
+        class="form-control me-2 rounded-pill px-4"
+        type="search"
+        placeholder="Buscar en StarGame"
+        aria-label="Search"
+      />
+      <button class="btn btn-outline-light rounded-pill" type="submit">
+        <i class="bi bi-search"></i>
+      </button>
+    </form>
+
+    <!-- Perfil y favoritos -->
+    <div class="d-flex align-items-center">
+      <!-- Avatar -->
+      <img src="/perfil.png" alt="Usuario" class="rounded-circle me-3" width="40" height="40" />
+
+      <!-- Favoritos -->
+      <a [routerLink]="['/favoritos']" class="btn btn-sm btn-primary me-3">
+        Favoritos
+        <i class="bi bi-heart-fill text-danger ms-1"></i>
+      </a>
+
+      <!-- Carrito -->
+      <a [routerLink]="['/carrito']" class="position-relative">
+        <i class="bi bi-cart-fill text-pink fs-4"></i>
+        <span *ngIf="cantidadProductos > 0" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+          {{cantidadProductos}}
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Menú inferior -->
+  <div class="container-fluid mt-2">
+    <ul class="navbar-nav mx-auto flex-row gap-4">
+      <li class="nav-item">
+        <a class="nav-link text-white fw-bold" [routerLink]="['/inicio']">inicio</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white fw-bold" [routerLink]="['/productos']">Pago</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white fw-bold" [routerLink]="['/ofertas']">Gratis</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white fw-bold" [routerLink]="['/contacto']">contacto</a>
+      </li>
+    </ul>
+  </div>
+
+  <div class="d-flex align-items-center">
+
+    <!-- iniciar -->
+    <a [routerLink]="['/iniciar-sesion']" class="btn btn-sm btn-primary me-3">
+      Iniciar Sesión
+    </a>
+
+    <!-- registrarse -->
+    <a [routerLink]="['/registro']" class="btn btn-sm btn-primary me-3">
+      Registrarse
+    </a>
+  </div>
+
+  <!-- Boton para alternar entre modo claro y modo oscuro-->
+  <li class="nav-item"> 
+    <button class="btn-outline-light ms-2 d-flex align-items-center" (click)="alternarModoOscuro()">
+      <i class="bi" [ngClass]="modoOscuroActivado ? 'bi-sun-fill' : 'bi-moon-fill'"></i>
+    </button>
+  </li>
+</nav>
+

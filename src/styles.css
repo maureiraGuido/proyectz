@@ -1,0 +1,34 @@
+/* You can add global styles to this file, and also import other style files */
+.dark-mode{
+    background-color: aqua;
+    color:black;
+}
+
+.dark-mode .navbar {
+    background-color: beige;
+}
+
+.dark-mode .nav-link{
+    color: rgb(60, 56, 56);
+}
+
+.dark-mode .btn-outline-light{
+    border-color: black;
+    color: black;
+}
+
+.dark-mode .btn-outline-light{
+    border-color: black;
+    color: black;
+}
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode p,
+.dark-mode a{
+    color: black !important;
+}
+
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

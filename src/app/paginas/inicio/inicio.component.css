@@ -1,0 +1,412 @@
+.carousel-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.carousel-slide {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.carousel-content {
+  position: absolute;
+  top: 20%;
+  left: 5%;
+  color: white;
+  max-width: 400px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+h3 {
+  font-size: 18px;
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.btn-mas {
+  background-color: #222;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.thumbnail-container {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.thumb {
+  width: 60px;
+  height: 40px;
+  object-fit: cover;
+  border: 2px solid white;
+  border-radius: 4px;
+}
+
+
+/*Galeria de foto*/
+
+/* Contenedor en formato grid que acomoda las tarjetas de forma responsiva */
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Columnas automáticas con mínimo de 250px */
+  gap: 20px; /* Espacio entre tarjetas */
+  padding: 40px; /* Separación interior de la sección */
+  background: #f5f5f5; /* Fondo claro */
+}
+
+/* Estilo de cada tarjeta individual de juego */
+.game-card {
+  height: 350px; /* Altura fija */
+  background-size: cover; /* La imagen cubre toda la tarjeta */
+  background-position: center; /* Centra la imagen */
+  border-radius: 12px; /* Bordes redondeados */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Sombra para dar profundidad */
+  transition: transform 0.3s ease; /* Animación suave al pasar el mouse */
+  cursor: pointer; /* Cursor de mano al pasar encima */
+}
+
+/* Efecto de aumento cuando el usuario pasa el mouse por encima */
+.game-card:hover {
+  transform: scale(1.05);
+}
+
+
+/* Estilos de la galería */
+
+.gallery {
+  /* Usa una cuadrícula flexible que se adapta a la pantalla */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px; /* Separación entre las imágenes */
+  padding: 20px; /* Espacio alrededor de la galería */
+}
+
+.gallery-item {
+  text-align: center; /* Centra el texto debajo de la imagen */
+  cursor: pointer; /* Cambia el cursor al pasar sobre la imagen */
+  transition: transform 0.3s ease; /* Animación al hacer hover */
+}
+
+.gallery-item img {
+  width: 100%; /* La imagen ocupa el ancho completo del contenedor */
+  border-radius: 8px; /* Bordes redondeados */
+}
+
+.gallery-item:hover {
+  transform: scale(1.05); /* Efecto zoom al pasar el mouse */
+}
+
+/* Estilos del modal */
+
+.modal {
+  position: fixed; /* Fija el modal sobre toda la pantalla */
+  top: 0;
+  left: 0;
+  width: 100%; /* Ocupa todo el ancho */
+  height: 100%; /* Ocupa todo el alto */
+  background-color: rgba(0, 0, 0, 0.8); /* Fondo oscuro semi-transparente */
+  display: flex; /* Centra el contenido */
+  align-items: center;
+  justify-content: center;
+  z-index: 999; /* Aparece sobre cualquier otro contenido */
+}
+
+.modal-content {
+  position: relative;
+  background: #fff; /* Fondo blanco para la imagen ampliada */
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 500px; /* Ancho máximo de la imagen ampliada */
+  text-align: center;
+}
+
+.modal-content img {
+  width: 100%; /* Imagen ampliada ocupa todo el ancho */
+  border-radius: 8px;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 28px; /* Tamaño del ícono "X" */
+  font-weight: bold;
+  cursor: pointer;
+  color: #333; /* Color del botón cerrar */
+}
+
+.close:hover {
+  color: #000; /* Color más oscuro al pasar el mouse */
+}
+.titulo{
+  text-align: center;
+}
+.trailer{
+  width: 500px;
+}
+p {
+  text-align: center;
+}
+h1 {
+  text-align: center;
+}
+.galeria{
+  width: 500px;
+}
+
+.bien{
+  width: 1200px;
+}
+
+
+
+
+
+
+/* Contenedor de la tarjeta */
+.game-tarjeta {
+  max-width: 600px;
+  background-color: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+
+/* Título de aviso */
+.game-title {
+  margin: 0 0 15px;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+
+/* Contenedor de imagen + etiquetas */
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+
+/* Imagen principal del juego */
+.game-image {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+
+/* Etiquetas (Game Pass y control) */
+.tag {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+
+/* Posición de la etiqueta Game Pass */
+.gamepass {
+  bottom: 10px;
+  left: 10px;
+  line-height: 1.1;
+  text-align: center;
+}
+
+
+/* Posición del ícono de control */
+.controller {
+  bottom: 10px;
+  right: 10px;
+  font-size: 20px;
+  padding: 6px 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Contenedor de la tarjeta */
+.game-carta {
+  max-width: 600px;
+  background-color: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+
+
+  margin: 50px;
+}
+
+
+/* Título de aviso */
+.game-title {
+  margin: 0 0 15px;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+
+/* Contenedor de imagen + etiquetas */
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+
+/* Imagen principal del juego */
+.game-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+
+/* Etiquetas (Game Pass y control) */
+.tag {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+
+/* Posición de la etiqueta Game Pass */
+.gamepass {
+  bottom: 10px;
+  left: 10px;
+  line-height: 1.1;
+  text-align: center;
+}
+
+
+/* Posición del ícono de control */
+.controller {
+  bottom: 10px;
+  right: 10px;
+  font-size: 20px;
+  padding: 6px 8px;
+}
+
+
+
+
+/* CONTENEDOR HORIZONTAL */
+.retiring-games-row {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 20px 10px;
+  background-color: #121212;
+  border-radius: 10px;
+}
+
+
+/* TARJETAS INDIVIDUALES */
+.game-carta {
+  background-color: #1f1f1f;
+  padding: 10px;
+  border-radius: 12px;
+  min-width: 240px;
+  flex: 0 0 auto;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+/* IMAGEN */
+.game-carta .image-wrapper {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+
+.game-carta .game-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+/* TÍTULO DEL JUEGO */
+.retiring-title {
+  color: #fff;
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+
+/* ETIQUETAS */
+.tag {
+  position: absolute;
+  padding: 4px 8px;
+  background-color: #000000bb;
+  color: white;
+  font-weight: bold;
+  font-size: 11px;
+  border-radius: 5px;
+  text-align: center;
+  line-height: 1.2;
+}
+
+
+.gamepass {
+  left: 10px;
+  bottom: 10px;
+}
+
+
+.controller {
+  right: 10px;
+  bottom: 10px;
+}

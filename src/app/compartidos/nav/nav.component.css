@@ -1,0 +1,15 @@
+.navbar {
+    background-color: #0a0f2c;
+    border-bottom: 2px solid #ffffff22;
+  }
+  
+  .nav-link:hover {
+    text-decoration: underline;
+  }
+  
+  .text-pink {
+    color: #ff69b4;
+  }
+  .pi{
+    width:80px;
+  }
